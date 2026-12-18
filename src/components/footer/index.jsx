@@ -66,7 +66,7 @@ const Footer = (props) =>{
                                 <li><Link onClick={ClickHandler} to="/case">New Participants</Link></li>
                                 <li><Link onClick={ClickHandler} to="/contact">Referral</Link></li>
                                 <li><Link onClick={ClickHandler} to="/event">Feedback</Link></li>
-                                <li><Link onClick={ClickHandler} to="/event">Blogs</Link></li>
+                                <li><Link onClick={ClickHandler} to="/blog">Blogs</Link></li>
                                 <li><Link onClick={ClickHandler} to="/contact">Contact Us</Link></li>
                             </ul>
                         </div>
