@@ -10,7 +10,7 @@ const BlogPage =() => {
     return(
         <Fragment>
             <Header/>
-            <PageTitle pageTitle={'Latest News'} pagesub={'Blog'}/> 
+            <PageTitle pageTitle={'Blog'} pagesub={'Blog'}/>
             <BlogList/>
             <Footer/>
             <Scrollbar/>
