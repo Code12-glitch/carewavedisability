@@ -1,7 +1,6 @@
 import React, {Fragment} from 'react';
 import Header from '../../components/header'
 import PageTitle from '../../components/pagetitle'
-import BlogList from '../../components/BlogList'
 import Footer from '../../components/footer'
 import Scrollbar from '../../components/scrollbar'
 
@@ -10,8 +9,7 @@ const BlogPage =() => {
     return(
         <Fragment>
             <Header/>
-            <PageTitle pageTitle={'Blog'} pagesub={'Blog'}/>
-            <BlogList/>
+            <PageTitle pageTitle={'Coming Soon'} pagesub={'Blog'}/>
             <Footer/>
             <Scrollbar/>
         </Fragment>
